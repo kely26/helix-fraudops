@@ -1,0 +1,16 @@
+{
+  "name": "helix-fraudops-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop launcher for the Helix FraudOps local demo environment.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron .",
+    "install:linux": "bash ./install-linux.sh",
+    "uninstall:linux": "bash ./uninstall-linux.sh"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7"
+  }
+}

@@ -1,0 +1,2 @@
+"""Investigation case management module."""
+

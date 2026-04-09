@@ -1,0 +1,2 @@
+"""Customer profiles module."""
+

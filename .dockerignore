@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+backend/.pytest_cache
+backend/__pycache__
+backend/helix_test.db
+backend/.mypy_cache
+backend/.ruff_cache
+backend/helix_fraud_monitoring_backend.egg-info
+frontend/.next
+frontend/node_modules
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
